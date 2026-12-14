@@ -453,3 +453,5 @@ npm run prisma:migrate
 ## 📝 License
 
 MIT
+
+Built by [Waseem Anjum](https://fabwaseem.com).
